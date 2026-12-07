@@ -1,6 +1,6 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
     <uses-permission android:name="android.permission.RECORD_AUDIO"/>
-    <application android:label="4-Track" android:theme="@style/AppTheme" android:allowBackup="false">
+    <application android:label="4-Track" android:theme="@style/AppTheme" android:allowBackup="false" android:largeHeap="true">
         <activity android:name=".MainActivity" android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN"/>
